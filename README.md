@@ -1,5 +1,4 @@
-# NVIDIA-NIM-RAG-Document-QA
-An AI-powered document question-answering application built using NVIDIA NIM, LangChain, FAISS, and Streamlit. Upload and process PDF documents, generate vector embeddings, and retrieve accurate answers to questions using NVIDIA's LLMs with Retrieval-Augmented Generation (RAG).
+ 
 # NVIDIA NIM – Document Question Answering (RAG)
 
 An AI-powered document question-answering application built using **NVIDIA NIM, LangChain, FAISS, and Streamlit**. This project uses Retrieval-Augmented Generation (RAG) to retrieve relevant information from PDF documents and generate context-based answers using NVIDIA's language models.
